@@ -415,6 +415,33 @@ Using AI-assisted development tools helped me review code and explore possible i
 \- Notifications for request updates.
 
 
+## Application Screenshots
+
+The following screenshots demonstrate FixNear's user interface and key customer and service-provider workflows.
+
+### 1. Login Page
+![Login](screenshots/Screenshot%202026-12-19%20203655.png)
+
+### 2. Customer Dashboard
+![Customer Dashboard](screenshots/Screenshot%202026-12-19%20203733.png)
+
+### 3. Create Service Request
+![Create Request](screenshots/Screenshot%202026-12-19%20203818.png)
+
+### 4. Customer Request Tracking
+![Request Tracking](screenshots/Screenshot%202026-12-19%20203832.png)
+
+### 5. Provider Dashboard
+![Provider Dashboard](screenshots/Screenshot%202026-12-19%20203849.png)
+
+### 6. Accept and Reject Requests
+![Provider Actions](screenshots/Screenshot%202026-12-19%20203859.png)
+
+### 7. Update Request Status
+![Update Status](screenshots/Screenshot%202026-12-19%20203908.png)
+
+### 8. Completed Service Requests
+![Completed Requests](screenshots/Screenshot%202026-12-19%20203928.png)
 
 \## Author
 
